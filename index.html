@@ -25,72 +25,46 @@
 
   <main id="home">
     <section class="intro">
-      <p class="eyebrow">A personal collection</p>
-      <h1>Things made<br>along the way.</h1>
+      <p class="eyebrow" id="intro-eyebrow">A personal collection</p>
+      <h1><span id="title-first">Things made</span><br><span id="title-second">along the way.</span></h1>
       <div class="intro-bottom">
-        <p class="intro-copy">A place for music, writing, photographs, and other things I make.</p>
-        <a class="text-link" href="#work">Explore the work <span aria-hidden="true">↘</span></a>
+        <p class="intro-copy" id="intro-copy">A place for music, writing, photographs, and other things I make.</p>
+        <a class="text-link" href="#work"><span id="explore-text">Explore the work</span> <span aria-hidden="true">↘</span></a>
       </div>
     </section>
 
     <section class="work-section" id="work" aria-label="Creative work">
       <a class="work-row" id="music" href="#music-detail">
-        <span class="work-index">01</span>
-        <span class="work-name">Music</span>
-        <span class="work-note">Songs, recordings &amp; sounds</span>
-        <span class="work-arrow" aria-hidden="true">↗</span>
+        <span class="work-index">01</span><span class="work-name" id="music-heading">Music</span>
+        <span class="work-note" id="music-note">Songs, recordings &amp; sounds</span><span class="work-arrow" aria-hidden="true">↗</span>
       </a>
-      <div class="section-detail" id="music-detail">
-        <p class="section-kicker">Music</p>
-        <p>Original songs and recordings.</p>
-        <p class="empty-note">No music links added yet.</p>
-      </div>
+      <div class="section-detail" id="music-detail"><p class="section-kicker">Music</p><p id="music-intro">Original songs and recordings.</p><div class="entry-list" id="music-items"></div></div>
 
       <a class="work-row" id="writing" href="#writing-detail">
-        <span class="work-index">02</span>
-        <span class="work-name">Writing</span>
-        <span class="work-note">Books, essays &amp; notes</span>
-        <span class="work-arrow" aria-hidden="true">↗</span>
+        <span class="work-index">02</span><span class="work-name" id="writing-heading">Writing</span>
+        <span class="work-note" id="writing-note">Books, essays &amp; notes</span><span class="work-arrow" aria-hidden="true">↗</span>
       </a>
-      <div class="section-detail" id="writing-detail">
-        <p class="section-kicker">Writing</p>
-        <p>Books, essays, and other writing.</p>
-        <p class="empty-note">No writing links added yet.</p>
-      </div>
+      <div class="section-detail" id="writing-detail"><p class="section-kicker">Writing</p><p id="writing-intro">Books, essays, and other writing.</p><div class="entry-list" id="writing-items"></div></div>
 
       <a class="work-row" id="visual" href="#visual-detail">
-        <span class="work-index">03</span>
-        <span class="work-name">Art &amp; Photography</span>
-        <span class="work-note">Images &amp; visual work</span>
-        <span class="work-arrow" aria-hidden="true">↗</span>
+        <span class="work-index">03</span><span class="work-name" id="visual-heading">Art &amp; Photography</span>
+        <span class="work-note" id="visual-note">Images &amp; visual work</span><span class="work-arrow" aria-hidden="true">↗</span>
       </a>
-      <div class="section-detail" id="visual-detail">
-        <p class="section-kicker">Art &amp; Photography</p>
-        <p>Photographs, artwork, and visual experiments.</p>
-        <p class="empty-note">No images or projects added yet.</p>
-      </div>
+      <div class="section-detail" id="visual-detail"><p class="section-kicker">Art &amp; Photography</p><p id="visual-intro">Photographs, artwork, and visual experiments.</p><div class="entry-list" id="visual-items"></div></div>
     </section>
 
     <section class="about" id="about">
-      <p class="eyebrow">A little about this site</p>
-      <div>
-        <h2>Made to keep<br>things together.</h2>
-        <p>This is a small, ongoing archive of creative work. It doesn't need to be comprehensive or finished. It is simply a place to gather things in one spot.</p>
-      </div>
+      <p class="eyebrow" id="about-eyebrow">A little about this site</p>
+      <div><h2><span id="about-heading-first">Made to keep</span><br><span id="about-heading-second">things together.</span></h2><p id="about-text">This is a small, ongoing archive of creative work. It doesn't need to be comprehensive or finished. It is simply a place to gather things in one spot.</p></div>
     </section>
 
     <section class="contact" id="contact">
-      <p class="eyebrow">Get in touch</p>
-      <h2>Say hello.</h2>
-      <p class="contact-note">Contact details will be added here.</p>
+      <p class="eyebrow" id="contact-eyebrow">Get in touch</p><h2 id="contact-heading">Say hello.</h2>
+      <p class="contact-note" id="contact-note">Contact details will be added here.</p><a class="text-link" id="contact-email" hidden></a>
     </section>
   </main>
 
-  <footer>
-    <span>Jake Edward Goldman</span>
-    <span>Personal archive</span>
-    <a href="#home">Back to top ↑</a>
-  </footer>
+  <footer><span>Jake Edward Goldman</span><span>Personal archive</span><a href="#home">Back to top ↑</a></footer>
   <script src="script.js"></script>
 </body>
 </html>
