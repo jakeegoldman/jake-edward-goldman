@@ -27,7 +27,7 @@ content:
           - { name: image, type: image }
           - name: audio
             type: file
-            options: { categories: [audio] }
+            options: { extensions: [mp3, m4a, wav, aac, ogg, flac] }
       - { name: writingHeading, label: Writing heading, type: string }
       - { name: writingNote, label: Writing short description, type: string }
       - { name: writingIntro, label: Writing introduction, type: text }
