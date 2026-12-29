@@ -7,12 +7,6 @@
   "musicHeading": "Music",
   "musicNote": "Songs, recordings & sounds",
   "musicIntro": "Original songs and recordings.",
-  "musicItems": [
-    {
-      "title": "bye tent",
-      "audio": "/uploads/bye tent.m4a"
-    }
-  ],
   "writingHeading": "Writing",
   "writingNote": "Books and Scripts",
   "writingIntro": "Books, scripts, and other writing.",
