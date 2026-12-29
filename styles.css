@@ -1,0 +1,90 @@
+* { box-sizing: border-box; }
+:root {
+  --paper: #f4f1e9;
+  --ink: #292b27;
+  --muted: #77796f;
+  --line: #d9d5ca;
+  --olive: #777d66;
+  --rust: #a45f48;
+  --blue: #6e8490;
+}
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+}
+a { color: inherit; text-decoration: none; }
+.site-header {
+  min-height: 76px;
+  padding: 0 7.2%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+.wordmark { font-size: 17px; font-weight: 600; letter-spacing: -.04em; }
+.wordmark span { color: var(--rust); }
+.main-nav { display: flex; gap: 29px; font-size: 12px; color: #55584f; }
+.main-nav a:hover, footer a:hover, .text-link:hover { color: var(--rust); }
+.menu-toggle { display: none; }
+main { max-width: 1120px; margin: 0 auto; padding: 0 7.2%; }
+.intro { padding: clamp(80px, 13vw, 155px) 0 92px; }
+.eyebrow, .section-kicker, .work-index {
+  text-transform: uppercase; letter-spacing: .14em; font-size: 10px; color: var(--muted);
+}
+.intro h1, .about h2, .contact h2 {
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -.055em;
+  line-height: .98;
+}
+.intro h1 { font-size: clamp(62px, 9vw, 112px); margin: 22px 0 35px; }
+.intro-bottom { display: flex; align-items: end; justify-content: space-between; max-width: 720px; }
+.intro-copy { max-width: 310px; color: #5f6259; margin: 0; font-size: 15px; }
+.text-link { font-size: 12px; border-bottom: 1px solid var(--ink); padding-bottom: 5px; }
+.text-link span { color: var(--rust); margin-left: 8px; }
+.work-section { border-top: 1px solid var(--line); }
+.work-row {
+  min-height: 112px; display: grid; grid-template-columns: 54px 1.1fr 1fr 25px;
+  align-items: center; gap: 14px; border-bottom: 1px solid var(--line);
+  transition: padding .2s ease, color .2s ease;
+}
+.work-row:hover { padding-left: 8px; color: var(--rust); }
+.work-index { color: var(--rust); }
+.work-name { font-family: "Newsreader", Georgia, serif; font-size: clamp(27px, 4vw, 42px); letter-spacing: -.035em; }
+.work-note { color: var(--muted); font-size: 12px; }
+.work-arrow { font-size: 18px; text-align: right; }
+.section-detail { padding: 22px 0 29px 68px; border-bottom: 1px solid var(--line); color: #5e6158; font-size: 13px; }
+.section-detail p { margin: 4px 0; }
+.section-kicker { color: var(--rust); }
+.empty-note { color: #929187; font-size: 11px; margin-top: 14px !important; }
+.about { padding: 125px 0 120px; display: grid; grid-template-columns: 1fr 1.4fr; gap: 30px; border-bottom: 1px solid var(--line); }
+.about h2, .contact h2 { font-size: clamp(42px, 6vw, 66px); margin: 10px 0 18px; }
+.about div > p { max-width: 430px; color: #62645b; font-size: 14px; }
+.contact { padding: 95px 0 105px; }
+.contact h2 { margin-bottom: 8px; }
+.contact-note { color: var(--muted); font-size: 12px; }
+footer {
+  border-top: 1px solid var(--line); padding: 23px 7.2%; display: flex;
+  justify-content: space-between; color: var(--muted); font-size: 11px;
+}
+@media (max-width: 650px) {
+  .site-header { min-height: 68px; padding: 0 6%; position: relative; }
+  .menu-toggle { display: block; border: 0; background: none; color: var(--ink); font: inherit; font-size: 12px; }
+  .main-nav { display: none; position: absolute; z-index: 5; top: 67px; left: 0; right: 0; padding: 18px 6%; background: var(--paper); border-bottom: 1px solid var(--line); flex-direction: column; gap: 13px; }
+  .main-nav.open { display: flex; }
+  main { padding: 0 6%; }
+  .intro { padding-top: 95px; padding-bottom: 75px; }
+  .intro-bottom { align-items: start; flex-direction: column; gap: 22px; }
+  .work-row { grid-template-columns: 28px 1fr 20px; min-height: 96px; gap: 9px; }
+  .work-note { grid-column: 2; grid-row: 2; margin-top: -22px; }
+  .work-arrow { grid-column: 3; grid-row: 1 / span 2; }
+  .section-detail { padding-left: 37px; }
+  .about { padding: 85px 0; grid-template-columns: 1fr; gap: 10px; }
+  .contact { padding: 75px 0; }
+  footer { padding: 20px 6%; gap: 12px; flex-wrap: wrap; }
+}
