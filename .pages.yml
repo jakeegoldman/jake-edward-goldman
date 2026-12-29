@@ -1,0 +1,65 @@
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: site
+    label: Website content
+    type: file
+    path: data/site.json
+    fields:
+      - { name: eyebrow, label: Intro label, type: string }
+      - { name: titleFirst, label: Main heading first line, type: string }
+      - { name: titleSecond, label: Main heading second line, type: string }
+      - { name: introCopy, label: Intro text, type: text }
+      - { name: exploreText, label: Explore link text, type: string }
+      - { name: musicHeading, label: Music heading, type: string }
+      - { name: musicNote, label: Music short description, type: string }
+      - { name: musicIntro, label: Music introduction, type: text }
+      - name: musicItems
+        label: Music entries
+        type: object
+        list: true
+        fields:
+          - { name: title, type: string }
+          - { name: description, type: text }
+          - { name: url, label: External link, type: string }
+          - { name: image, type: image }
+          - name: audio
+            type: file
+            options: { categories: [audio] }
+      - { name: writingHeading, label: Writing heading, type: string }
+      - { name: writingNote, label: Writing short description, type: string }
+      - { name: writingIntro, label: Writing introduction, type: text }
+      - name: writingItems
+        label: Writing entries
+        type: object
+        list: true
+        fields:
+          - { name: title, type: string }
+          - { name: description, type: text }
+          - { name: url, label: External link, type: string }
+          - { name: image, type: image }
+          - name: attachment
+            type: file
+            options: { categories: [document], extensions: [pdf] }
+      - { name: visualHeading, label: Art and photography heading, type: string }
+      - { name: visualNote, label: Art and photography short description, type: string }
+      - { name: visualIntro, label: Art and photography introduction, type: text }
+      - name: visualItems
+        label: Art and photography entries
+        type: object
+        list: true
+        fields:
+          - { name: title, type: string }
+          - { name: description, type: text }
+          - { name: url, label: External link, type: string }
+          - { name: image, type: image }
+      - { name: aboutEyebrow, label: About label, type: string }
+      - { name: aboutHeadingFirst, label: About heading first line, type: string }
+      - { name: aboutHeadingSecond, label: About heading second line, type: string }
+      - { name: aboutText, label: About text, type: text }
+      - { name: contactEyebrow, label: Contact label, type: string }
+      - { name: contactHeading, label: Contact heading, type: string }
+      - { name: contactNote, label: Contact text, type: text }
+      - { name: email, label: Contact email address, type: string }
